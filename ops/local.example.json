@@ -1,0 +1,7 @@
+{
+  "data_dir": "../var/tongke-data",
+  "port": 8080,
+  "log_file": "../var/log/tongke.log",
+  "tls_certificate": null,
+  "tls_private_key": null
+}

@@ -1,0 +1,43 @@
+# Runtime data, local settings and credentials
+/var/
+/tmp/
+/output/
+/ops/dist/
+/backend/core/.local/
+/ops/local.json
+.env
+.env.*
+!.env.example
+**/credentials*.json
+*.sqlite
+*.sqlite3
+*.sqlite3-*
+*.db
+*.db-*
+*.log
+*.pem
+*.key
+*.pfx
+*.p12
+__pycache__/
+*.py[cod]
+/web/.t03-check-*/
+/backend/**/.t01-test-*/
+/docs/THREADS.md
+/docs/dispatch.json
+/AGENTS.md
+# Generated legacy demo bundles; formal UI source lives in web/
+/*.zip
+/admin.html
+/student.html
+/teacher.html
+/index.html
+/app.js
+
+# Local legacy prototype files (not the formal app)
+/*.png
+/*.css
+/*.html
+/*.js
+/build_preview.py
+/build_v3.py
